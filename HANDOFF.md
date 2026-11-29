@@ -172,3 +172,12 @@ Avant de répondre à l'utilisateur ou d'ajouter du code :
     - Scorbunnies autonomes (`Target extends Vehicle`) avec traînées plasma jaune, fuite d'urgence (`evade`) et son de panique aigu à la détection.
     - Menu Burger ergonomique avec tiroir escamotable (`☰ Paramètres`), badge d'état persistant (`🐰 Scorbunnies | 🐍 Anneaux Onix | 💥 Miam | 🕹️ Contrôles | 🔊 BGM`), et contrôles complets.
 - **Transmission** : Création du présent fichier [HANDOFF.md](HANDOFF.md).
+
+### Session 29 Novembre 2026 — Projet final `projet/` (Moo's Funfair, dépôt git séparé)
+- **README détaillé** : `projet/README.md` (règles du cours, fitness, GA, comportements par entité). Sections ✏️ à compléter par l'auteur (noms, liens, MON EXPÉRIENCE, IDE/IA).
+- **TF.js en local** (`projet/assets/lib/tf.min.js`) avec secours CDN : le Derby fonctionne hors-ligne.
+- **Échap** : dans un mini-jeu, ouvre/ferme sa pause (`handleEscape()` dans chaque scène) au lieu du livre-menu ; M ouvre le livre-menu.
+- **Bunny Derby** : choix du cerveau par couloir (« Race Grid »), libellé honnête « Rule driver » pour le pilote sans réseau, configuration sauvegardée lue sur la topologie du cerveau, un cerveau impose son nombre de rayons.
+- **Steering partout** : Moo (clavier + arrive au clic), visiteurs du Hub (`useBehaviorSet`), obstacles patrouilleurs du Snake (`arrive`) passent par le BehaviorManager / la formule de Reynolds. `GardenFruit.avoidWalls` remplacé par `boundaries()` du cours.
+- **Bugs** : canetons du Hub sortaient de la mare, papillons attirés vers la place centrale, sprite `kid_4dir_sheet` introuvable (404), favicon 404.
+- **Nettoyage** : suppression de `PlaceholderGameScene.js` et de l'ancien visualiseur `assets/world/hub/{index.html,sketch.js}`, assets legacy non utilisés plus chargés.
